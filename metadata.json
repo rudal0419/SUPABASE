@@ -1,0 +1,5 @@
+{
+  "name": "MoongTodo - Cute Multi-Category Task Manager",
+  "description": "A feature-rich todo application with a calendar view, category separation (Personal/Company), priority-based auto-migration for unfinished important tasks, and support for stickers and emojis.",
+  "requestFramePermissions": []
+}
